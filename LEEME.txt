@@ -1,0 +1,22 @@
+Turbo C-- portable para Windows x64
+
+Inicia el programa con TurboCmm.exe.
+
+El ZIP contiene una imagen de aplicacion con el runtime de Java incluido. No es
+necesario instalar Java en la computadora destino. Extrae la carpeta completa
+antes de abrir TurboCmm.exe; no copies el .exe separado de los archivos que lo
+acompanan.
+
+En el programa, usa Importar Texto para abrir archivos .tcmm (tambien admite
+.txt) y Guardar como... para guardar el codigo con extension .tcmm. Al iniciar,
+Turbo C-- registra .tcmm para abrirse con doble clic. Si Windows mantiene otra
+aplicacion como predeterminada, usa Abrir con y selecciona TurboCmm.exe una vez.
+
+El boton Procesar realiza los tres analisis. Si el codigo es valido, permite
+guardar el fuente cuando tiene cambios y elegir el nombre del ejecutable. El
+resultado es una carpeta portable con el .exe y el runtime; copia la carpeta
+completa a la otra computadora.
+
+Para generar otro paquete desde el proyecto, usa un JDK 21 o superior en
+Windows x64 y ejecuta desde esta carpeta:
+    powershell -ExecutionPolicy Bypass -File .\crear_portable.ps1
